@@ -93,6 +93,11 @@ Because the Docker sandbox is configured with **PowerShell Transcription** via t
 *   **Automatic Sync**: These files are saved directly to the host's log folder thanks to the Docker volume mapping.
 *   **Forensic Timeline**: Each transcript includes an invocation header showing the exact start/end times and user metadata.
 
+##  Download Compiled Binary
+For users who do not wish to compile the source code, the latest stable executable is available here:
+
+**[Download BWFinal.exe (v1.0.0)](https://github.com/carrottop81690/DFOR740Final/releases/download/v1.0.0/BWFinal.exe)**
+
 
 ## Security Warning
 This tool is intended for **research and educational purposes only**. Deploying a honeypot on a production network can increase your attack surface. Ensure the Docker container is properly isolated and the host machine is hardened.
